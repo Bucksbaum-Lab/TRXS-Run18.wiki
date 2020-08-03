@@ -61,7 +61,7 @@ The file manager provides details on which XTC files are currently on the disk d
 Confluence is a collection of wikis detailing the experimental equipment available at the LCLS, experimental conditions, server status, and [psana documentation](https://confluence.slac.stanford.edu/display/PSDM/LCLS+Data+Analysis).
 
 ## JupyterHub
-JupyterHub provides a GUI analysis enviroment for Python similar to Matlab. SLAC allows you to run a JupyterHub server from psana to allow for data analysis. Note that you do not need to SSH into the psana servers to use this tool. Herre is the direct link to your [JupyterHub server](https://pswww.slac.stanford.edu/jupyterhub/hub/home).
+JupyterHub provides a GUI analysis enviroment for Python similar to Matlab. SLAC allows you to run a JupyterHub server from psana to allow for data analysis. Note that you do not need to SSH into the psana servers to use this tool. Here is the direct link to your [JupyterHub server](https://pswww.slac.stanford.edu/jupyterhub/hub/home).
 
 ## Wait, there are no experiments listed in the data manager for me to access?!?!
 You must request access from the experiment PI to obtain data access. They can do this from the data manager by adding your unix account to the list of collaborators. If you are reading this Wiki, you likely want access to xppl2816 and xppx29516 from Mike Glownia (jglownia@slac.stanford.edu)

@@ -3,6 +3,8 @@ Data analysis at the LCLS is relatively well documented across several Wiki's. T
 # Getting Started
 The first thing you'll need to start analyzing data on the LCLS servers is a SLAC UNIX computer account. There is a page with a How-To guide for making this account [here](https://lcls.slac.stanford.edu/computer-accounts). You'll need some help from the POC of your specific beamtime if you're not SLAC/Stanford personnel. Have them email the address on the linked page requesting for you to get access to the [User Portal](https://userportal.slac.stanford.edu/). From there, you can request and set up your UNIX account.
 
+Once this is set up, you will be able to get onto LCLS psana servers, the ones used for all LCLS data analysis, via the pslogin server.
+
 # Where's the data stored?
 Data at the LCLS is stored on the psana servers. These are accessed by SSH (Secure Socket Shell) from the pslogin servers. The pslogin servers must first be accessed before logging into the psana server. 
 

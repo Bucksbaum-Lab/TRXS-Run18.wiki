@@ -11,7 +11,7 @@ This wiki will walk through the Jupyter notebooks that accomplish these three st
 
 # PointDataGrabber.ipynb
 
-Point data is for any detector that writes out a single numerical value for each X-ray shot. Examples include e-beam charge, total fluorescence in a gas detector (characterizes X-ray fluence), delay stage position, etc. This notebook grabs all point data for a data run quickly by submitting a batch job to retrieve all the values in parallel. It then drops any shots that are empty of data and writes all of the point data into a single file, which is called "pointData-run-<runNumber>.pkl". This .pkl file is a python pickle file which stores a python object on disk in a serialized format. These types of files can easily be read into python using the pickle module.
+Point data is for any detector that writes out a single numerical value for each X-ray shot. Examples include e-beam charge, total fluorescence in a gas detector (characterizes X-ray fluence), delay stage position, etc. This notebook grabs all point data for a data run quickly by submitting a batch job to retrieve all the values in parallel. It then drops any shots that are empty of data and writes all of the point data into a single file, which is called "pointData-run-\<runNumber\>.pkl". This .pkl file is a python pickle file which stores a python object on disk in a serialized format. These types of files can easily be read into python using the pickle module.
 
 # CSPADGrabber.ipynb
 

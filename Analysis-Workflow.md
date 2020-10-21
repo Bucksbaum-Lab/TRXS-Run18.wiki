@@ -15,7 +15,7 @@ Point data is for any detector that writes out a single numerical value for each
 
 # CSPADGrabber.ipynb
 
-This notebook reads in the x-ray pixel detector files. First, it loads in the point data that was saved to disk in "pointData-run-<runNumber>.pkl" and then filters out detector shots that have bad point data values. This is accomplished in the "Specify good idxs" section using the runFilter() function. The names of the point data values to filter on are passed to that method as an array called filterOn. The maddevs parameter specifies the number of median absolute deviations that are tolerable. This function will filter out any data point where one of the filter names deviates from the median by more than the specified number of median absolute deviations. This returns a boolean array which is True for good data points and False for bad ones.
+This notebook reads in the x-ray pixel detector files. First, it loads in the point data that was saved to disk in "pointData-run-\<runNumber\>.pkl" and then filters out detector shots that have bad point data values. This is accomplished in the "Specify good idxs" section using the runFilter() function. The names of the point data values to filter on are passed to that method as an array called filterOn. The maddevs parameter specifies the number of median absolute deviations that are tolerable. This function will filter out any data point where one of the filter names deviates from the median by more than the specified number of median absolute deviations. This returns a boolean array which is True for good data points and False for bad ones.
 
 Next, the time delays are generated and stored in TTTime. A histogram of the time delays from this run in picoseconds is shown.
 

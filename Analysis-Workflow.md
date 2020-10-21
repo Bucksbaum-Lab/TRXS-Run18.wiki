@@ -13,7 +13,7 @@ This wiki will walk through the Jupyter notebooks that accomplish these three st
 
 Point data is for any detector that writes out a single numerical value for each X-ray shot. Examples include e-beam charge, total fluorescence in a gas detector (characterizes X-ray fluence), delay stage position, etc. This notebook grabs all point data for a data run quickly by submitting a batch job to retrieve all the values in parallel. It then drops any shots that are empty of data and writes all of the point data into a single file, which is called "pointData-run-<runNumber>.pkl". This .pkl file is a python pickle file which stores a python object on disk in a serialized format. These types of files can easily be read into python using the pickle module.
 
-#CSPADGrabber.ipynb
+# CSPADGrabber.ipynb
 
 This notebook reads in the x-ray pixel detector files. First, it loads in the point data that was saved to disk in "pointData-run-<runNumber>.pkl" and then filters out detector shots that have bad point data values. This is accomplished in the "Specify good idxs" section using the runFilter() function. The names of the point data values to filter on are passed to that method as an array called filterOn. The maddevs parameter specifies the number of median absolute deviations that are tolerable. This function will filter out any data point where one of the filter names deviates from the median by more than the specified number of median absolute deviations. This returns a boolean array which is True for good data points and False for bad ones.
 

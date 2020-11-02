@@ -34,6 +34,7 @@ At the LCLS, the data is stored in a data format developed in house: XTC. The XT
 During an experiment, data is logged during a user specified run. Within a run, data is saved on a shot-by-shot basis, ie. one fire of the x-rays = one shot or, rather, event.
 
 **IMPORTANT:** The data location has changed due to the recent NFS migration!
+
 The data is stored at /cds/data/psdm/HUTCHNAME/EXPERIMENTNAME/xtc for XTC files and /cds/data/psdm/HUTCHNAME/EXPERIMENTNAME/h5 for h5 files.
 
 ## How do I read XTC files?

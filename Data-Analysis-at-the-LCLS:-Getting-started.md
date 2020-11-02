@@ -69,6 +69,6 @@ JupyterHub provides a GUI analysis enviroment for Python similar to Matlab. SLAC
 You must request access from the experiment PI to obtain data access. They can do this from the data manager by adding your unix account to the list of collaborators. If you are reading this Wiki, you likely want access to xppl2816 and xppx29516 from Mike Glownia (jglownia@slac.stanford.edu) or cxic00318 from Meng Liang (mliang@slac.stanford.edu).
 
 # Who to contact when something goes horribly, horribly wrong?
-pcds-help@slac.stanford.edu will be able to resolve any issues with the above portals and servers. (They're also really nice and quick to respond!)
+pcds-help@slac.stanford.edu will be able to resolve any general issues for you. (They're also really nice and quick to respond!) For specific issues (controls, DAQ, IT infrastructure), see https://confluence.slac.stanford.edu/pages/viewpage.action?pageId=94179364
 
 I'd suggest emailing them right off the bat to ask for your unix account to be converted to the bash shell. (Default is the csh shell which is an outdated terminal shell).

@@ -33,6 +33,6 @@ After this, the time binned and summed images can be saved to disk and plotted b
 
 # LegendreAnalysis.ipynb
 
-This notebook takes the timebinned detector data that was written to disk by CSPADGrabber.ipynb and projects it azimuthally onto Legendre polynomials. This requires knowledge of the detector geometry, so the CSPADgeometry() function must be used to specify the x and y coordinates of the pixels in physical space. At this point, the detector values in physical space may be converted into momentum transfer Q. The Thomson correction is then applied to the data to correct for the way the scattering cross-section varies as a function of angle with the X-ray polarization vector.
+This notebook takes the timebinned detector data that was written to disk by CSPADGrabber.ipynb and projects it azimuthally onto Legendre polynomials. This requires knowledge of the detector geometry, which needs to be solved using calibrant gases such as Ar or SF<sub>6</sub>. This calibration should yield an effective distance between the scattering cell and the detector, from which the pixel-to-Q space can be calculated.
 
 The x and y coordinates are converted into Qx and Qy values, and then these values are rebinned radially. This gives a set of pixel values in (Q, theta) space. From there, the data can be projected onto Legendre polynomials in cos(theta). Once this is done, the time-binned and Legendre-projected data is written to .h5 files. 

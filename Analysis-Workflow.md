@@ -36,3 +36,7 @@ After this, the time binned and summed images can be saved to disk and plotted b
 This notebook takes the timebinned detector data that was written to disk by CSPADGrabber.ipynb and projects it azimuthally onto Legendre polynomials. This requires knowledge of the detector geometry, which needs to be solved using calibrant gases such as Ar or SF<sub>6</sub>. This calibration should yield an effective distance between the scattering cell and the detector, from which the pixel-to-Q space can be calculated.
 
 The x and y coordinates are converted into Qx and Qy values, and then these values are rebinned radially. This gives a set of pixel values in (Q, theta) space. From there, the data can be projected onto Legendre polynomials in cos(theta). Once this is done, the time-binned and Legendre-projected data is written to .h5 files. 
+
+# ROI-Analysis.ipynb
+
+This is used in four-point and time delay scans to investigate the change in signal over to regions of interest (ROIs) on the detector. In this notebook, two square ROIs are defined at different locations on the detector, and the ratio of the summed signals from these two ROIs are plotted as a function of time delay. This is used to find t=0 when there is sample in the cell. There is now functionality to display the ROI locations on the detector by defining a list of [x0, y0, dx, dy] lists that specify the ROI dimensions.
